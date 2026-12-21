@@ -1,0 +1,84 @@
+Python 3.10.12, numpy 2.2.6
+circuit file 49Q_OLE_circuit_L_3_b_0.25_delta0.15.qasm: sha256 4aae5089337253921cd70df470dc52b5243e0c8410b36a6bcbb43497db48db29
+sessions: 2026-12-18, 2026-12-19, 2026-12-20; same qubit map in every session: True; inputs: one file for all sessions
+
+SESSION 2026-12-18  opened 2026-12-18T01:50:32Z  closed 2026-12-18T02:38:37Z  device ibm_kingston
+  dci92qu3bgfs73dn8peg  submitted 01:50:35  executed 01:51:55 to 01:52:07  QPU   0 s  qubit selection
+  dci93kkf4m3s73cd1mcg  submitted 01:52:18  executed 01:58:11 to 01:58:29  QPU  17 s  chunk 0 (first chunk; recorded, not used)
+  dci96jkf4m3s73cd1prg  submitted 01:58:38  executed 02:03:42 to 02:15:07  QPU  17 s  chunk 1
+  dci9ed9kg2os73ej93tg  submitted 02:15:17  executed 02:31:50 to 02:32:07  QPU  17 s  chunk 2
+  dci9mccf4m3s73cd2gf0  submitted 02:32:18  executed 02:38:15 to 02:38:33  QPU  17 s  chunk 3
+  QPU seconds (whole jobs): 68 by the job records; 81 by the fall in the account balance (9606 to 9525)
+  device's published calibration: last update 2026-12-17 17:27:03-07:00 at the start, 2026-12-17 18:48:22-07:00 at the end; entries among the 49 qubits that differ: two-qubit 0 of 432; single-qubit and readout 0 of 338
+  chunk 0 (first, not used) m 0.27234 ± 0.00380  F 0.32589 ± 0.00482  f 0.8357
+  chunk 1                   m 0.27731 ± 0.00380  F 0.33724 ± 0.00480  f 0.8223
+  chunk 2                   m 0.26550 ± 0.00381  F 0.31698 ± 0.00484  f 0.8376
+  chunk 3                   m 0.27991 ± 0.00379  F 0.32635 ± 0.00482  f 0.8577
+  stop check after 1 used chunk : f 0.8223, error 0.0162, at or below 0.0118: False
+  stop check after 2 used chunks: f 0.8297, error 0.0121, at or below 0.0118: False
+  stop check after 3 used chunks: f 0.8390, error 0.0098, at or below 0.0118: True
+  value: f 0.8390 ± 0.0098 (shot 0.0098, jackknife 0.0097); recorded at the time 0.839018 ± 0.009807; from the exact value +1.70 errors
+  delta = 0 signal across used chunks: chi-square 8.85 on 2, p 0.012
+  circuit signal across used chunks: chi-square 8.14 on 2, p 0.017
+  exclusion rule (150-shot delta = 0 signal per used chunk: 0.3100, 0.3213, 0.3300; median 0.3213; excluded if more than 3 of its errors below): excluded none; recorded none
+  pre-set condition, 150-shot sample: f 0.885566 ± 0.035427 against 0.808 to 0.824 (within 3 errors): passed True; recorded 0.885566, passed True
+
+SESSION 2026-12-19  opened 2026-12-19T14:46:11Z  closed 2026-12-19T15:13:05Z  device ibm_kingston
+  dcj9hdm3bgfs73dopbkg  submitted 14:46:14  executed 14:47:52 to 14:48:04  QPU  13 s  qubit selection
+  dcj9ic9kg2os73ekni4g  submitted 14:48:17  executed 14:54:35 to 14:54:52  QPU  17 s  chunk 0 (first chunk; recorded, not used)
+  dcj9lh9kg2os73eknlog  submitted 14:55:01  executed 15:01:54 to 15:02:12  QPU  17 s  chunk 1
+  dcj9ovcs3rfc73banvbg  submitted 15:02:21  executed 15:07:20 to 15:07:38  QPU  17 s  chunk 2
+  dcj9rh1kg2os73eknsu0  submitted 15:07:50  executed 15:12:43 to 15:13:00  QPU  17 s  chunk 3
+  QPU seconds (whole jobs): 81 by the job records; 81 by the fall in the account balance (8831 to 8750)
+  device's published calibration: last update 2026-12-19 07:19:41-07:00 at the start, 2026-12-19 07:46:57-07:00 at the end; entries among the 49 qubits that differ: two-qubit 0 of 432; single-qubit and readout 0 of 338
+  chunk 0 (first, not used) m 0.25906 ± 0.00382  F 0.31161 ± 0.00485  f 0.8314
+  chunk 1                   m 0.27987 ± 0.00379  F 0.33313 ± 0.00481  f 0.8402
+  chunk 2                   m 0.28187 ± 0.00379  F 0.33411 ± 0.00481  f 0.8436
+  chunk 3                   m 0.27934 ± 0.00380  F 0.33573 ± 0.00481  f 0.8321
+  stop check after 1 used chunk : f 0.8402, error 0.0167, at or below 0.0118: False
+  stop check after 2 used chunks: f 0.8419, error 0.0128, at or below 0.0118: False
+  stop check after 3 used chunks: f 0.8386, error 0.0096, at or below 0.0118: True
+  value: f 0.8386 ± 0.0096 (shot 0.0096, jackknife 0.0094); recorded at the time 0.838604 ± 0.009563; from the exact value +1.70 errors
+  delta = 0 signal across used chunks: chi-square 0.15 on 2, p 0.928
+  circuit signal across used chunks: chi-square 0.25 on 2, p 0.884
+  exclusion rule (150-shot delta = 0 signal per used chunk: 0.3113, 0.3367, 0.3613; median 0.3367; excluded if more than 3 of its errors below): excluded none; recorded none
+  pre-set condition, 150-shot sample: f 0.866639 ± 0.034390 against 0.808 to 0.824 (within 3 errors): passed True; recorded 0.866639, passed True
+
+SESSION 2026-12-20  opened 2026-12-20T19:06:32Z  closed 2026-12-20T19:58:12Z  device ibm_kingston
+  dck2eess3rfc73bbnio0  submitted 19:06:35  executed 19:07:57 to 19:08:08  QPU  13 s  qubit selection
+  dck2fbpkg2os73elodb0  submitted 19:08:31  executed 19:19:01 to 19:20:11  QPU  31 s  chunk 0 (first chunk; recorded, not used)
+  dck2kue3bgfs73dpqcc0  submitted 19:20:25  executed 19:28:43 to 19:29:24  QPU  31 s  chunk 1
+  dck2p8e3bgfs73dpqhjg  submitted 19:29:37  executed 19:37:54 to 19:39:51  QPU  31 s  chunk 2
+  dck2u5e3bgfs73dpqn7g  submitted 19:40:05  executed 19:48:11 to 19:49:03  QPU  31 s  chunk 3
+  dck32epkg2os73elp3b0  submitted 19:49:15  executed 19:57:12 to 19:58:07  QPU  31 s  chunk 4
+  QPU seconds (whole jobs): 168 by the job records; 168 by the fall in the account balance (8750 to 8582)
+  device's published calibration: last update 2026-12-20 11:16:25-07:00 at the start, 2026-12-20 11:16:25-07:00 at the end; entries among the 49 qubits that differ: two-qubit 0 of 432; single-qubit and readout 0 of 338
+  chunk 0 (first, not used) m 0.26338 ± 0.00381  F 0.31948 ± 0.00484  f 0.8244
+  chunk 1                   m 0.27322 ± 0.00380  F 0.32359 ± 0.00483  f 0.8443
+  chunk 2                   m 0.26031 ± 0.00382  F 0.32380 ± 0.00483  f 0.8039
+  chunk 3                   m 0.25966 ± 0.00382  F 0.30802 ± 0.00485  f 0.8430
+  chunk 4                   m 0.25659 ± 0.00382  F 0.30984 ± 0.00485  f 0.8281
+  stop check after 1 used chunk : f 0.8443, error 0.0203, at or below 0.0118: False
+  stop check after 2 used chunks: f 0.8241, error 0.0143, at or below 0.0118: False
+  stop check after 3 used chunks: f 0.8302, error 0.0122, at or below 0.0118: False
+  stop check after 4 used chunks: f 0.8297, error 0.0098, at or below 0.0118: True
+  value: f 0.8297 ± 0.0098 (shot 0.0088, jackknife 0.0098); recorded at the time 0.829696 ± 0.009799; from the exact value +0.74 errors
+  delta = 0 signal across used chunks: chi-square 9.37 on 3, p 0.025
+  circuit signal across used chunks: chi-square 11.22 on 3, p 0.011
+  exclusion rule (150-shot delta = 0 signal per used chunk: 0.3333, 0.3333, 0.3025, 0.3121; median 0.3227; excluded if more than 3 of its errors below): excluded none; recorded none
+  pre-set condition, 150-shot sample: f 0.808780 ± 0.030461 against 0.808 to 0.824 (within 3 errors): passed True; recorded 0.808780, passed True
+
+POOLED (all 10 used chunks as one measurement; the jackknife is over the 32 inputs, common to all sessions)
+  f = 0.8353 ± 0.0055   (m 0.271359 ± 0.001203; F 0.324880 ± 0.001526; shot 0.0054; jackknife 0.0055; the larger is used)
+  jackknife over the 10 used chunks (reported): 0.0047
+  one standard error, exact ratio interval: 0.8297 to 0.8408
+  95% interval (31 degrees of freedom): 0.8240 to 0.8466
+  against the exact value 0.822488318 (an open third-party submission to the tracker (issue 256), not a listed entry): reading minus exact +0.01277 (+1.55%); +2.32 errors; two-sided p 0.0272 (31 degrees of freedom)
+  sessions against one value (shot errors; the inputs are common to all sessions): chi-square 0.67 on 2, p 0.714
+  QPU seconds, three sessions: 330 by the account balance; 317 by the job records; shots in the value: circuit 640,000, delta = 0 version 384,000
+
+SENSITIVITY (reported, not conditions)
+  with one session removed: 2026-12-18: 0.8336, 2026-12-19: 0.8338, 2026-12-20: 0.8388
+  with one input removed: 0.8333 to 0.8381
+  input signs 17 and 15; with the two sign classes weighted equally: f = 0.8350
+  with the unused first chunks included: f = 0.8342 ± 0.0049
